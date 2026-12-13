@@ -1,8 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
-        <members>sfdc_default_ReportExport_Protection</members>
-        <name>TransactionSecurityPolicy</name>
+        <members>Account</members>
+        <members>Asset</members>
+        <members>AssociatedLocation</members>
+        <members>Campaign</members>
+        <members>Case</members>
+        <members>ChannelProgram</members>
+        <members>ChannelProgramLevel</members>
+        <members>Contact</members>
+        <members>ContentDocument</members>
+        <members>Contract</members>
+        <members>Event</members>
+        <members>Lead</members>
+        <members>NewObjectTEst__c</members>
+        <members>Opportunity</members>
+        <members>Order</members>
+        <members>PartnerFundAllocation</members>
+        <members>PartnerFundClaim</members>
+        <members>PartnerFundRequest</members>
+        <members>PartnerMarketingBudget</members>
+        <members>Prueba_1__c</members>
+        <members>Solution</members>
+        <members>Task</members>
+        <members>WorkPlan</members>
+        <members>WorkPlanTemplate</members>
+        <members>WorkPlanTemplateEntry</members>
+        <members>WorkStep</members>
+        <members>WorkStepTemplate</members>
+        <members>echosign_dev1__Agreement_Notification__c</members>
+        <members>echosign_dev1__Agreement_Template__c</members>
+        <members>echosign_dev1__Agreement_Type__c</members>
+        <members>echosign_dev1__Attachment_Mutex__c</members>
+        <members>echosign_dev1__Attachment_Template__c</members>
+        <members>echosign_dev1__DocumentKeyMutex__c</members>
+        <members>echosign_dev1__EchoSignGroupMapping__c</members>
+        <members>echosign_dev1__EchoSign_User_Sync_Result__c</members>
+        <members>echosign_dev1__Field_Template__c</members>
+        <members>echosign_dev1__Form_Field_Child_Mapping_Entry__c</members>
+        <members>echosign_dev1__Form_Field_Child_Mapping__c</members>
+        <members>echosign_dev1__Layer_Template__c</members>
+        <members>echosign_dev1__Library_Template__c</members>
+        <members>echosign_dev1__ParticipantSet__c</members>
+        <members>echosign_dev1__Recipient_Template__c</members>
+        <members>echosign_dev1__SIGN_AgreementEvent__c</members>
+        <members>echosign_dev1__SIGN_Agreement__c</members>
+        <members>echosign_dev1__SIGN_Data_Mapping__c</members>
+        <members>echosign_dev1__SIGN_Field_Mapping__c</members>
+        <members>echosign_dev1__SIGN_File_Mapping__c</members>
+        <members>echosign_dev1__SIGN_Form_Field_Import__c</members>
+        <members>echosign_dev1__SIGN_Form_Field_Mapping_Entry__c</members>
+        <members>echosign_dev1__SIGN_Form_Field_Mapping__c</members>
+        <members>echosign_dev1__SIGN_Merge_Mapping__c</members>
+        <members>echosign_dev1__SIGN_Object_Mapping__c</members>
+        <members>echosign_dev1__SIGN_Recipients__c</members>
+        <members>echosign_dev1__SIGN_SignedAgreement__c</members>
+        <members>echosign_dev1__SIGN_Trigger__c</members>
+        <members>echosign_dev1__Sign_Workflow__c</members>
+        <name>TopicsForObjects</name>
     </types>
     <version>68.0</version>
 </Package>
